@@ -1,0 +1,67 @@
+section{
+    margin: 50px 200px 0 200px;
+}
+
+.sectionTitle{
+    margin: 80px 200px 30px 200px;
+    color: black;
+    font-weight: 600;
+    line-height: 5px;
+}
+
+.chartsSection{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.sectionDescription{
+    font-size: 20px;
+    margin: 0px 200px 30px 200px;
+    line-height: 0;
+    color: var(--main-text-color);
+}
+
+.fadeIn {
+    animation: fadeIn 0.4s ease-out 0.2s forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1600px) {
+    section{
+        margin: 50px 100px 0 100px;
+    }
+
+    .sectionTitle{
+        margin: 80px 100px 30px 100px;
+    }
+
+    .sectionDescription{
+        margin: 0px 100px 30px 100px;
+    }
+}
+
+@media (max-width: 1400px) {
+    section{
+        margin: 50px 50px 0 50px;
+    }
+
+    .sectionTitle{
+        margin: 80px 50px 30px 50px;
+    }
+
+    .sectionDescription{
+        margin: 0px 50px 30px 50px;
+    }
+}

@@ -1,0 +1,67 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0!important;
+    margin: 0!important;
+}
+
+article{
+    background-color: white;
+    padding: 30px!important;
+    border-radius: 25px;
+}
+
+.pictureWrapper{
+    border-radius: 15px;
+    overflow: hidden;
+    width: 125px;
+    height: 135px;
+}
+
+.profilePicture{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.profilePicture:hover{
+    transform: scale(1.3);
+}
+
+.mainInfos{
+    display: flex;
+    gap: 50px;
+}
+
+.title{
+    color: var(--dark-text-color);
+    font-weight: 500;
+    font-size: 36px;
+    margin: 0;
+}
+
+.mainInfos div{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.profileSeparator{
+    height: 10px;
+    border-bottom: 1px solid #E7E7E7;
+}
+
+.sideInfos ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    font-weight: 500;
+    list-style: none;
+    font-size: 20px;
+}

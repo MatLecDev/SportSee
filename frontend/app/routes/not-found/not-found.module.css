@@ -1,0 +1,9 @@
+.wrapper{
+    height: calc(100vh - 228px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    color: black;
+    margin: 0 50px;
+}

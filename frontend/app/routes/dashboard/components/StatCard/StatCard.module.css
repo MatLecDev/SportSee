@@ -1,0 +1,26 @@
+.card{
+    padding: 20px 40px!important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    margin-bottom: 20px;
+    line-height: 0px;
+    border-radius: 20px;
+}
+
+.name{
+    font-size: 22px;
+}
+
+.value{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.unit{
+    color: var(--light-blue);
+    font-size: 22px;
+    margin-left: 10px;
+    font-weight: 500;
+}

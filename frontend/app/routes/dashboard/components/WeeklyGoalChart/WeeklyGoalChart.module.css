@@ -1,0 +1,26 @@
+.container{
+    width: 45%;
+    padding: 40px 0!important;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.title{
+    font-size: 30px;
+    line-height: 0;
+    color: var(--deep-blue);
+    font-weight: 500;
+    padding-left: 40px;
+}
+
+.subTitle{
+    font-size: 22px;
+    color: var(--light-blue);
+    margin-left: 10px;
+}
+
+.description{
+    padding-left: 40px;
+    font-size: 18px;
+}
+

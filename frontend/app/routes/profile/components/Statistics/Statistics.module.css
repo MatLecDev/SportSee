@@ -1,0 +1,18 @@
+.statistics{
+    padding: 0!important;
+    margin: 0!important;
+}
+
+.title{
+    color: var(--dark-text-color);
+    font-weight: 500;
+    font-size: 36px;
+    margin: 0;
+}
+
+.statsGrid{
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}

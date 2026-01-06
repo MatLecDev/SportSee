@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --main-bg-color: #f2f3ff;
+    --main-text-color: #707070;
+    --dark-text-color: #111111;
+    --deep-blue: #0B23F4;
+    --light-blue: #B6BDFC;
+    --deep-red: #F4320B;
+    --light-red: #FCC1B6;
+}
+
+body{
+    background-color: var(--main-bg-color);
+    font-family: "Inter", sans-serif;
+    color: var(--main-text-color);
+    padding: 0;
+    margin: 0;
+}

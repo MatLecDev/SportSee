@@ -1,0 +1,24 @@
+.card{
+    padding: 10px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    background-color: var(--deep-blue);
+    font-size: 22px;
+}
+
+.value{
+    font-size: 28px;
+}
+
+.unit{
+    color: var(--light-blue);
+    font-size: 22px;
+}
+
+@media (max-width: 1200px){
+    .card{
+        padding: 0 20px!important;
+    }
+}
